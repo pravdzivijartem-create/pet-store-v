@@ -1099,10 +1099,19 @@ header .nav2 button:active {
     color: var(--kein-veiß);
     border: none;
     margin-top: 65px;
+    transition: 0.2s;
+}
+
+.modal-login:hover {
+    background-color: var(--rot);
+}
+
+.modal-login:active {
+    background-color: var(--orange);
+    transform: scale(0.9);
 }
 
 .modal-letzte-p {
-    font-family: DM Sans;
     font-weight: 500;
     font-style: Medium;
     font-size: 20px;
@@ -1113,7 +1122,11 @@ header .nav2 button:active {
     top: 10px;
 }
 
-.modal-letzte-pa {
+.up {
+    background: none;
+    border: none;
+    position: relative;
+    right: 5px;
     font-weight: 700;
     font-style: Bold;
     font-size: 20px;
@@ -1123,4 +1136,280 @@ header .nav2 button:active {
     text-decoration-skip-ink: auto;
     color: var(--dunkelblau);
     margin-left: 5px;
+}
+
+.backrop2 {
+    width: 100%;
+    height: 100%;
+    display: none;
+    z-index: 99999;
+    backdrop-filter: brightness(80%);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.modal2 {
+    background-color: var(--veiß);
+    width: 700px;
+    height: 806px;
+    padding-left: 85px;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    z-index: 9999;
+}
+
+.close2 {
+    background: none;
+    border: none;
+    position: relative;
+    margin-top: 20px;
+    left: 535px;
+    z-index: 888;
+}
+
+.modal-cleintatodiv2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+    bottom: 68px;
+    right: 30px;
+}
+
+.modal-cleintatodiv2 h4:last-of-type {
+    width: 170px;
+    height: 61px;
+    border-radius: 10px;
+    padding-top: 11px;
+    padding-right: 9px;
+    padding-bottom: 4px;
+    padding-left: 18px;
+    background-color: var(--lila);
+    font-weight: 600;
+    font-size: 36px;
+    text-transform: uppercase;
+    color: var(--kein-veiß);
+}
+
+.modal-cleintatodiv2 h4:first-of-type {
+    font-weight: 600;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: var(--dunkelblau);
+}
+
+.modal2 form input {
+    width: 526px;
+    height: 60px;
+    border-radius: 15px;
+    border-width: 1px;
+    background-color: #F2E0D066;
+    border: solid 2px var(--dunkelblau);
+}
+
+.modal2 form {
+    position: relative;
+    bottom: 150px;
+}
+
+.inp {
+    position: relative;
+    bottom: 15px;
+}
+
+.inp:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.img-ukrn {
+    position: relative;
+    right: 470px;
+    bottom: 10px;
+    border: solid 1px var(--dunkelblau);
+    border-bottom: none;
+    border-top: none;
+    border-left: none;
+    padding-right: 15px;
+}
+
+.modal-sextel2 {
+    font-weight: 600;
+    font-size: 16px;
+    color: #290E46CC;
+    position: relative;
+    top: 0px;
+}
+
+.modal-sextel3 {
+    font-weight: 600;
+    font-size: 16px;
+    color: #290E46CC;
+    position: relative;
+    top: -15px;
+}
+
+.inp3 {
+    position: relative;
+    bottom: 25px;
+}
+
+.modal-sextel4 {
+    font-weight: 600;
+    font-size: 16px;
+    color: #290E46CC;
+    position: relative;
+    top: -25px;
+}
+
+.inp4 {
+    position: relative;
+    bottom: 38px;
+}
+
+.modal-sextel5 {
+    font-weight: 600;
+    font-size: 16px;
+    color: #290E46CC;
+    position: relative;
+    top: -40px;
+}
+
+.inp5 {
+    position: relative;
+    bottom: 50px;
+}
+
+.modal-btnauge2 {
+    position: relative;
+    right: 50px;
+    top: -31px;
+    background: none;
+    border: none;
+}
+
+.modal-btnauge2-3 {
+    position: relative;
+    right: 45px;
+    top: -44px;
+    background: none;
+    border: none;
+}
+
+.modal-login2 {
+    width: 526px;
+    height: 55px;
+    border-radius: 10px;
+    padding-top: 12px;
+    padding-right: 113px;
+    padding-bottom: 12px;
+    padding-left: 114px;
+    background-color: var(--orange);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: var(--kein-veiß);
+    border: none;
+    margin-top: -30px;
+    transition: 0.2s;
+}
+
+.modal-login2:hover {
+    background-color: var(--rot);
+}
+
+.modal-login2:active {
+    background-color: var(--orange);
+    transform: scale(0.9);
+}
+
+.modal-letzte-p2 {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: var(--dunkelblau);
+    text-align: center;
+    margin-right: 95px;
+    position: relative;
+    top: -10px;
+}
+
+
+
+
+
+
+
+
+
+.backrop3 {
+    width: 100%;
+    height: 100%;
+
+    z-index: 99999;
+    backdrop-filter: brightness(80%);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.modal3 {
+    background-color: var(--veiß);
+    width: 746px;
+    height: 838px;
+    padding-left: 30px;
+    padding-right: 30px;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    z-index: 9999;
+}
+
+.div-cast-img {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    bottom: 20px;
+}
+
+.div-cast-img h3 {
+    font-family: var(--Titan-One);
+    font-weight: 400;
+    font-size: 40px;
+    text-transform: uppercase;
+    color: var(--dunkelblau);
+}
+
+.modal3-kleinetatodiv {
+    background-color: var(--kein-veiß);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 56px;
+    width: 658px;
+    height: 136px;
+    border-radius: 15px;
+}
+
+.btn-1-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.btn-1-btn button {
+    background: none;
+    border: none;
+}
+
+.btn-1-btn p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
 }

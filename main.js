@@ -16,3 +16,31 @@ open.addEventListener("click", () => {
 close.addEventListener("click", () => {
     modal.style.display = "none";
 })
+
+
+const up = document.getElementById("up");
+const close2 = document.getElementById("close2");
+const modal2 = document.getElementById("backdrop2");
+
+up.addEventListener("click", () => {
+    modal2.style.display = "block";
+})
+
+close2.addEventListener("click", () => {
+    modal2.style.display = "none";
+})
+
+up.addEventListener("click", () => {
+    modal.style.display = "none";
+})
+
+
+const login = document.getElementById("login");
+
+login.addEventListener("click", () => {
+    modal.style.display = "block";
+})
+
+login.addEventListener("click", () => {
+    modal2.style.display = "none";
+})
