@@ -44,3 +44,16 @@ login.addEventListener("click", () => {
 login.addEventListener("click", () => {
     modal2.style.display = "none";
 })
+
+
+const open3 = document.getElementById("open3");
+const close3 = document.getElementById("close3");
+const modal3 = document.getElementById("backdrop3");
+
+open3.addEventListener("click", () => {
+    modal3.style.display = "block";
+})
+
+close3.addEventListener("click", () => {
+    modal3.style.display = "none";
+})

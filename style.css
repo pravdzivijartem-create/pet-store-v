@@ -12,6 +12,8 @@
     --lila: #9A75BF;
     --grau: #00000080;
     --hellblau: #BADAFF66;
+    --grin: #138F0B;
+
 }
 
 body {
@@ -729,7 +731,7 @@ header .nav2 button:active {
 }
 
 .faq-quest:hover {
-    transform: scale(1.1);
+    transform: scale(1.04);
 }
 
 .faq-answer {
@@ -755,8 +757,9 @@ header .nav2 button:active {
 }
 
 .sec6 {
+    padding-top: 30px;
     width: 100%;
-    height: 405px;
+    height: 435px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1338,18 +1341,10 @@ header .nav2 button:active {
     top: -10px;
 }
 
-
-
-
-
-
-
-
-
 .backrop3 {
     width: 100%;
     height: 100%;
-
+    display: none;
     z-index: 99999;
     backdrop-filter: brightness(80%);
     position: fixed;
@@ -1377,12 +1372,44 @@ header .nav2 button:active {
     bottom: 20px;
 }
 
+.close3 {
+    border: none;
+    background: none;
+}
+
 .div-cast-img h3 {
     font-family: var(--Titan-One);
     font-weight: 400;
     font-size: 40px;
     text-transform: uppercase;
     color: var(--dunkelblau);
+}
+
+.modal3-großetatodiv {
+    position: relative;
+    bottom: 40px;
+    overflow-y: scroll;
+    border-radius: 10px;
+}
+
+/* товщина скролбара */
+.modal3-großetatodiv::-webkit-scrollbar {
+    width: 13px;
+    height: 419px;
+}
+
+/* фон скролбара */
+.modal3-großetatodiv::-webkit-scrollbar-track {
+    background: #F2E0D066;
+    border-radius: 5px;
+}
+
+/* повзунок */
+.modal3-großetatodiv::-webkit-scrollbar-thumb {
+    background: var(--kein-veiß);
+    width: 13px;
+    height: 44px;
+    border-radius: 5px;
 }
 
 .modal3-kleinetatodiv {
@@ -1400,7 +1427,10 @@ header .nav2 button:active {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 16px;
+    gap: 12px;
+    position: relative;
+    right: 45px;
+    bottom: 10px;
 }
 
 .btn-1-btn button {
@@ -1412,4 +1442,286 @@ header .nav2 button:active {
     font-weight: 500;
     font-style: Medium;
     font-size: 24px;
+}
+
+.modal3-div1-1 {
+    position: relative;
+    right: 30px;
+}
+
+.modal3-div1-1 h4 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    color: var(--dunkelblau);
+    position: relative;
+    top: 30px;
+    margin: 0px;
+}
+
+.modal3-div1-1 .ppp {
+    font-weight: 400;
+    font-size: 14px;
+    position: relative;
+    top: 15px;
+}
+
+.img-ab-punkt {
+    position: absolute;
+    top: 20px;
+    left: 230px;
+}
+
+.modal3-sh5p s {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--purpure);
+    opacity: 40%;
+    position: relative;
+    top: 80px;
+}
+
+.modal3-sh5p h5 {
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--purpure);
+    position: relative;
+    top: 17px;
+    left: 50px;
+}
+
+.modal3-sh5p p {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--rot);
+    position: relative;
+    bottom: 58px;
+}
+
+.modal3-imgmüll {
+    background-color: var(--lila);
+    position: relative;
+    left: 22px;
+    width: 55px;
+    height: 136px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border: none;
+}
+
+.modal3-kleinetatodiv2 {
+    background-color: var(--kein-veiß);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 61px;
+    width: 658px;
+    height: 136px;
+    border-radius: 15px;
+    position: relative;
+    top: 13px;
+}
+
+.btn-1-btn2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    right: 55px;
+    bottom: 40px;
+}
+
+.btn-1-btn2 button {
+    background: none;
+    border: none;
+}
+
+.modal3-p2 {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+}
+
+.modal3-div1-1-2 {
+    position: relative;
+    right: 42px;
+    top: 15px;
+}
+
+.modal3-div1-1-2 h4 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    color: var(--dunkelblau);
+    position: relative;
+    top: 8px;
+}
+
+.ppp2 {
+    font-weight: 400;
+    font-size: 14px;
+    position: relative;
+    bottom: 15px;
+}
+
+.img-ab-punkt2 {
+    position: absolute;
+    left: 400px;
+}
+
+.dolar14 {
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--purpure);
+}
+
+.img-müll2 {
+    width: 55px;
+    height: 136px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color: var(--lila);
+    position: relative;
+    left: 23px;
+    border: none;
+}
+
+.modal3-kleinetatodiv3 {
+    background-color: var(--kein-veiß);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 41px;
+    width: 658px;
+    height: 136px;
+    border-radius: 15px;
+    position: relative;
+    top: 27px;
+}
+
+.modal3-div1-1-3 h4 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    color: var(--dunkelblau);
+    position: relative;
+    top: 20px;
+    right: 20px;
+}
+
+.ppp3 {
+    font-weight: 400;
+    font-size: 14px;
+    position: relative;
+    bottom: 3px;
+    right: 20px;
+}
+
+.btn-1-btn3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    bottom: 30px;
+    right: 84px;
+}
+
+.btn-1-btn3 button {
+    background: none;
+    border: none;
+}
+
+.btn-1-btn3 p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+}
+
+.img-ab-punkt3 {
+    position: absolute;
+    left: 400px;
+}
+
+.modal3-sh5p-2 s {
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--purpure);
+    opacity: 40%;
+    position: relative;
+    top: 63px;
+    right: 30px;
+}
+
+.modal3-sh5p-2 h5 {
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--purpure);
+    position: relative;
+    left: 30px;
+}
+
+.modal3-sh5p-2 p {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--rot);
+    position: relative;
+    bottom: 40px;
+    right: 30px;
+}
+
+.img-müll3 {
+    width: 55px;
+    height: 136px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color: var(--lila);
+    position: relative;
+    left: 21px;
+    border: none;
+    padding-top: 51px;
+    padding-left: 12px;
+}
+
+.modal3-divtext {
+    width: 322px;
+    height: 108px;
+    position: relative;
+    left: 350px;
+    bottom: 20px;
+}
+
+.modal3-divtext div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal3-divtext .pp1 {
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--dunkelblau);
+}
+
+.modal3-divtext p {
+    margin: 2px;
+}
+
+.modal3-divtext .pp-1{
+font-weight: 400;
+font-size: 16px;
+color: var(--dunkelblau);
+}
+
+.modal3-divtext .pp-2{
+font-weight: 400;
+font-size: 14px;
+color: var(--rot);
+}
+
+.modal3-divtext .pp-3{
+font-weight: 400;
+font-size: 16px;
+color: var(--grin);
 }
