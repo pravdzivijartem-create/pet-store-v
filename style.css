@@ -13,7 +13,6 @@
     --grau: #00000080;
     --hellblau: #BADAFF66;
     --grin: #138F0B;
-
 }
 
 body {
@@ -1221,6 +1220,7 @@ header .nav2 button:active {
 .inp {
     position: relative;
     bottom: 15px;
+    padding-left: 80px;
 }
 
 .inp:focus {
