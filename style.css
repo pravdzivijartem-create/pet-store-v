@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Titan+One&display=swap');
 
-
 :root {
     --DM-Sans: "DM Sans", sans-serif;
     --Titan-One: "Titan One", sans-serif;
@@ -959,11 +958,6 @@ header .nav2 button:active {
     color: var(--kein-veiß);
 }
 
-
-
-
-
-
 .backrop {
     width: 100%;
     height: 100%;
@@ -1708,20 +1702,146 @@ header .nav2 button:active {
     margin: 2px;
 }
 
-.modal3-divtext .pp-1{
-font-weight: 400;
-font-size: 16px;
-color: var(--dunkelblau);
+.modal3-divtext .pp-1 {
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--dunkelblau);
 }
 
-.modal3-divtext .pp-2{
-font-weight: 400;
-font-size: 14px;
-color: var(--rot);
+.modal3-divtext .pp-2 {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--rot);
 }
 
-.modal3-divtext .pp-3{
-font-weight: 400;
-font-size: 16px;
-color: var(--grin);
+.modal3-divtext .pp-3 {
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--grin);
+}
+
+.modal3-letztediv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+    position: relative;
+    bottom: 85px;
+}
+
+.modal3-letztediv22 h4 {
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: var(--dunkelblau);
+}
+
+.modal3-letztediv22 input {
+    width: 322px;
+    height: 45px;
+    border-radius: 10px;
+    border: solid 1px var(--lila);
+    padding-left: 85px;
+    position: relative;
+    right: 0px;
+    bottom: 60px;
+}
+
+.modal3-letztediv22 .ukr-btn1 {
+    background: none;
+    border-bottom: none;
+    border-top: none;
+    border-left: none;
+    border-right: solid 1px var(--lila);
+    height: 44px;
+    padding-right: 10px;
+    z-index: 55;
+    position: relative;
+    left: 4px;
+    top: -16px;
+}
+
+.modal3-letztediv22 .btn-fstord {
+    width: 322px;
+    height: 45px;
+    border-radius: 10px;
+    border-width: 2px;
+    gap: 10px;
+    padding-top: 10px;
+    padding-right: 92px;
+    padding-bottom: 12px;
+    padding-left: 92px;
+    border: solid 2px var(--lila);
+    color: var(--lila);
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    background-color: var(--white);
+    position: relative;
+    bottom: 55px;
+    transition: 0.2s;
+}
+
+.modal3-letztediv22 .btn-fstord:hover {
+    border-width: 4px;
+}
+
+.modal3-letztediv22 .btn-fstord:active {
+    border-width: 0px;
+}
+
+.modal3-h4h4 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal3-h4h4 h4 {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: var(--dunkelblau);
+}
+
+.modal3-div-form {
+    position: relative;
+    bottom: 18px;
+}
+
+.modal3-div-form input {
+    width: 322px;
+    height: 45px;
+    border-radius: 10px;
+    border-width: 1px;
+    border: dashed 1px var(--purpure);
+    position: relative;
+    bottom: 25px;
+}
+
+.modal3-div-form button {
+    width: 322px;
+    height: 45px;
+    border-radius: 10px;
+    gap: 10px;
+    padding-top: 12px;
+    padding-right: 13px;
+    padding-bottom: 12px;
+    background-color: var(--orange);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: var(--kein-veiß);
+    border: none;
+    position: relative;
+    bottom: 20px;
+    transition: 0.2s;
+}
+
+.modal3-div-form button:hover {
+    background-color: var(--rot);
+}
+
+.modal3-div-form button:active {
+    background-color: var(--orange);
+    transform: scale(0.9);
 }
